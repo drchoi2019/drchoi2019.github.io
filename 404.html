@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404</title>
+<script>
+/* GitHub Pages는 경로의 대소문자를 구분한다.
+   /West/ 처럼 대문자로 들어온 주소를 소문자로 넘겨준다. */
+(function () {
+  var p = location.pathname;
+  var lower = p.toLowerCase();
+  if (lower !== p) { location.replace(lower + location.search + location.hash); }
+})();
+</script>
+<style>
+  html,body{margin:0;height:100%;background:#0d0d0d;color:#aaa;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  body{display:flex;align-items:center;justify-content:center}
+  main{text-align:center;padding:2rem;line-height:1.9}
+  h1{margin:0 0 .4em;font-size:3rem;font-weight:400;color:#fff}
+  a{color:#55ffff}
+</style>
+</head>
+<body>
+<main>
+  <h1>404</h1>
+  <p>그 주소에는 아무것도 없어요.</p>
+  <p><a href="/">drchoi2019.github.io</a></p>
+</main>
+</body>
+</html>
